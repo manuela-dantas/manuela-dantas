@@ -1,4 +1,4 @@
-# Olá 👋, me chamo Manuela Dantas
+# Olá 👋, me chamo Manuela Rodrigues
 🚀 **Estudante de Computação & Desenvolvedora Python Júnior**  
 
 **Desenvolvedora Web Python Júnior, com experiência em criação de sites e sistemas com formação continuada pela IFB & IHBR**

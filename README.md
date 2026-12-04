@@ -56,8 +56,7 @@
 
 ---
 
-## 💭
-
+💭
 > _"I think therefore i'm "_
 
 ---
